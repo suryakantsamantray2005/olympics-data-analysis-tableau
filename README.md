@@ -61,3 +61,15 @@ This project demonstrates the use of Tableau for exploratory data analysis and v
 ## Tableau Public Dashboard
 
 [Click here to view the dashboard](https://public.tableau.com/views/Book1_17978075578720/overall?:language=en-US&:sid=&:redirect=auth&publish=yes&showOnboarding=true&:display_count=n&:origin=viz_share_link)
+
+## Data Source
+
+The dataset used in this project contains historical Olympic Games data, including athlete details, countries, sports, participation, and medal information.
+
+**Source:** [Kaggle – 120 Years of Olympic History](## Data Source
+
+The dataset used in this project contains historical Olympic Games data, including athlete details, countries, sports, participation, and medal information.
+
+**Source:** [Kaggle – 120 Years of Olympic History](https://www.kaggle.com/datasets/heesoo37/120-years-of-olympic-history-athletes-and-results)
+
+The dataset covers Olympic history from 1896 to 2016.
