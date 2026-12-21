@@ -72,4 +72,8 @@ The dataset used in this project contains historical Olympic Games data, includi
 
 **Source:** [Kaggle – 120 Years of Olympic History](https://www.kaggle.com/datasets/heesoo37/120-years-of-olympic-history-athletes-and-results)
 
+## Additional Dataset
+
+- **city_loc_corrected.csv** – A city location dataset used to support geographical mapping and visualization in the Olympic Games Tableau project.
+
 The dataset covers Olympic history from 1896 to 2016.
